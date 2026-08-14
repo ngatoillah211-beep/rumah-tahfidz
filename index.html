@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rumah Tahfidz Fatimah Hasan</title>
+
+  <meta name="description" content="Website resmi Rumah Tahfidz Fatimah Hasan - Program Tahfidz Al-Qur'an 30 Juz.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f7faf8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #075e54, #128c7e);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,.1);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #075e54;
+      text-decoration: none;
+      padding: 15px 18px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #e8f5e9;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .judul {
+      text-align: center;
+      color: #075e54;
+      margin-bottom: 35px;
+      font-size: 30px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 25px;
+      background: #25d366;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #075e54;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.07);
+    }
+
+    .santri {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      min-width: 500px;
+    }
+
+    th, td {
+      padding: 14px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    th {
+      background: #075e54;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f1f8f5;
+    }
+
+    .contact {
+      text-align: center;
+      background: #e8f5e9;
+      border-radius: 20px;
+    }
+
+    .wa {
+      display: inline-block;
+      margin-top: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #075e54;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    .arab {
+      font-size: 27px;
+      direction: rtl;
+      margin: 20px 0;
+      color: #075e54;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 28px;
+      }
+
+      header {
+        padding: 50px 15px;
+      }
+
+      nav a {
+        padding: 10px 8px;
+        font-size: 13px;
+      }
+
+      .judul {
+        font-size: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🏡 Rumah Tahfidz Fatimah Hasan</h1>
+    <p>Mencetak Generasi Qur'ani, Berakhlak Mulia dan Berprestasi</p>
+
+    <p class="arab">
+      وَخَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ
+    </p>
+
+    <p>
+      "Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya."
+    </p>
+
+    <a href="#pendaftaran" class="hero-button">
+      📖 Daftar Santri
+    </a>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#program">Program</a>
+    <a href="#santri">Santri</a>
+    <a href="#pendaftaran">Pendaftaran</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="beranda">
+    <h2 class="judul">Selamat Datang</h2>
+
+    <div class="about">
+      <p>
+        Selamat datang di website resmi Rumah Tahfidz Fatimah Hasan.
+        Kami berkomitmen membantu anak-anak dan generasi muda untuk
+        mencintai, membaca, menghafal dan mengamalkan Al-Qur'an.
+      </p>
+
+      <br>
+
+      <p>
+        Melalui pembelajaran yang terarah dan suasana yang islami,
+        kami berusaha mencetak generasi Qur'ani yang memiliki hafalan
+        kuat sekaligus akhlak yang mulia.
+      </p>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <h2 class="judul">Tentang Kami</h2>
+
+    <div class="about">
+      <h3>Rumah Tahfidz Fatimah Hasan</h3>
+
+      <p>
+        Rumah Tahfidz Fatimah Hasan merupakan tempat pembinaan
+        generasi Qur'ani yang fokus pada pendidikan dan hafalan
+        Al-Qur'an.
+      </p>
+
+      <br>
+
+      <p>
+        Kami membuka kesempatan bagi para santri untuk belajar
+        Al-Qur'an dengan bimbingan yang insyaAllah istiqamah,
+        disiplin dan penuh kasih sayang.
+      </p>
+    </div>
+  </section>
+
+  <section id="program">
+    <h2 class="judul">Program Kami</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>📖 Tahfidz Al-Qur'an</h3>
+        <p>
+          Program menghafal Al-Qur'an secara bertahap dan terarah
+          hingga 30 juz.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🕌 Tahsin</h3>
+        <p>
+          Pembelajaran membaca Al-Qur'an dengan memperbaiki
+          makhraj dan tajwid.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌙 Murojaah</h3>
+        <p>
+          Pengulangan hafalan untuk menjaga kualitas dan kekuatan
+          hafalan para santri.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>❤️ Akhlak</h3>
+        <p>
+          Pembinaan adab dan akhlak berdasarkan nilai-nilai
+          Al-Qur'an dan Sunnah.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="santri">
+    <h2 class="judul">Perkembangan Hafalan Santri</h2>
+
+    <div class="santri">
+
+      <table>
+        <tr>
+          <th>No</th>
+          <th>Nama Santri</th>
+          <th>Hafalan</th>
+          <th>Setoran</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Saefudin</td>
+          <td>Juz 21</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Abdul</td>
+          <td>Juz 12</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Fatih</td>
+          <td>Juz 22</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Rahmat</td>
+          <td>Juz 13</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Alfi</td>
+          <td>Juz 22</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+        <tr>
+          <td>6</td>
+          <td>Ade</td>
+          <td>Juz 21</td>
+          <td>Subuh & Maghrib</td>
+        </tr>
+
+      </table>
+
+    </div>
+  </section>
+
+  <section id="pendaftaran">
+    <h2 class="judul">Pendaftaran Santri Baru</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>📚 Program Tahfidz</h3>
+        <p>Program Tahfidz Al-Qur'an hingga 30 juz.</p>
+      </div>
+
+      <div class="card">
+        <h3>💰 Biaya</h3>
+        <p>
+          Program Tahfidz 30 juz gratis tanpa dipungut biaya,
+          sesuai ketentuan program.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>⏰ Setoran</h3>
+        <p>
+          Setoran
